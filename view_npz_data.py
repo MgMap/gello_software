@@ -123,7 +123,7 @@ def view_episode_data(npz_file: str, output_dir: Optional[str] = None):
             is_terminal = np.array(is_terminal)
             is_first = np.array(is_first)
         else:
-            print("❌ No steps found in nested format")
+            print(" No steps found in nested format")
             return
     else:
         # Original step-wise arrays format
